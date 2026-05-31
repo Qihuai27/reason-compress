@@ -1,0 +1,64 @@
+[
+  {
+    "_id": "tiny_bridge_1",
+    "question": "What city is the capital of the country where the Eiffel Tower is located?",
+    "answer": "Paris",
+    "type": "bridge",
+    "level": "easy",
+    "context": [
+      [
+        "Eiffel Tower",
+        [
+          "The Eiffel Tower is located in Paris.",
+          "It is a wrought-iron tower on the Champ de Mars."
+        ]
+      ],
+      [
+        "Paris",
+        [
+          "Paris is the capital and largest city of France.",
+          "The city is known for art and fashion."
+        ]
+      ],
+      [
+        "Berlin",
+        [
+          "Berlin is the capital of Germany.",
+          "It is located in northeastern Germany."
+        ]
+      ]
+    ],
+    "supporting_facts": [["Eiffel Tower", 0], ["Paris", 0]]
+  },
+  {
+    "_id": "tiny_comparison_1",
+    "question": "Which company was founded earlier, Apple or Microsoft?",
+    "answer": "Microsoft",
+    "type": "comparison",
+    "level": "medium",
+    "context": [
+      [
+        "Apple Inc.",
+        [
+          "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+          "The company sells consumer electronics."
+        ]
+      ],
+      [
+        "Microsoft",
+        [
+          "Microsoft was founded in 1975 by Bill Gates and Paul Allen.",
+          "It develops software and cloud services."
+        ]
+      ],
+      [
+        "IBM",
+        [
+          "IBM was founded in 1911 as the Computing-Tabulating-Recording Company.",
+          "It is an American technology company."
+        ]
+      ]
+    ],
+    "supporting_facts": [["Apple Inc.", 0], ["Microsoft", 0]]
+  }
+]

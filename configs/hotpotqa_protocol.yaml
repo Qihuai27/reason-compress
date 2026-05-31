@@ -1,0 +1,15 @@
+seed: 13
+dataset: hotpotqa/hotpot_qa
+dataset_config: distractor
+split: validation
+local_json:
+controller_base_model: Qwen/Qwen3-4B-Instruct-2507
+tool_base_model: Qwen/Qwen3-4B-Instruct-2507
+t_max: 3
+max_support: 2
+eta_support: 0.5
+lambda_paragraph: 0.02
+lambda_call: 0.01
+lambda_tool_token: 0.002
+lambda_controller_token: 0.002
+lambda_invalid: 1.0

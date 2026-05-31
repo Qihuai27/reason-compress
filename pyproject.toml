@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pntd"
+version = "0.1.0"
+description = "Protocolized Neural Tool Distillation on HotpotQA"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8",
+]
+model = [
+  "accelerate>=0.34",
+  "datasets>=2.20",
+  "peft>=0.12",
+  "transformers>=4.44",
+  "trl>=0.10",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "gpu: tests that require local model weights or GPU execution",
+]
